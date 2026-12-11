@@ -18,7 +18,7 @@ Type Amharic with English letters. Geez keyboard with offline word suggestions
 
 **Full description: new opening** (keep the rest of the current description below it)
 
-Addiyon is a free Amharic keyboard for Android with no ads. Type Amharic (አማርኛ) with the English letters you already know: selam becomes ሰላም as you type. Every Ge'ez (Fidel) letter, Ge'ez numbers (፩ ፪ ፫) and Ethiopic punctuation (። ፣) are built in, and an Amharic dictionary suggests whole words, offline.
+Addiyon is a free Amharic keyboard for Android with no ads on the keyboard. Type Amharic (አማርኛ) with the English letters you already know: selam becomes ሰላም as you type. Every Ge'ez (Fidel) letter, Ge'ez numbers (፩ ፪ ፫) and Ethiopic punctuation (። ፣) are built in, and an Amharic dictionary suggests whole words, offline.
 
 When you want help, AI quick edits above the keys fix grammar, make a message more professional or friendly, or shorten it, in Amharic or English.
 
@@ -32,7 +32,7 @@ When you want help, AI quick edits above the keys fix grammar, make a message mo
 
 **Full description: opening**
 
-አዲዮን ማስታወቂያ የሌለው ነጻ የአማርኛ ኪቦርድ ነው። በሚያውቁት የእንግሊዝኛ ፊደል አማርኛ ይጻፉ፦ selam ሲሉ ወዲያው ሰላም ይሆናል። ሁሉም የግዕዝ ፊደላት፣ የግዕዝ ቁጥሮች (፩ ፪ ፫) እና ሥርዓተ ነጥቦች (። ፣) አሉት። የአማርኛ መዝገበ ቃላት ያለ ኢንተርኔት ሙሉ ቃላትን ይጠቁማል።
+አዲዮን ኪቦርዱ ላይ ማስታወቂያ የሌለው ነጻ የአማርኛ ኪቦርድ ነው። በሚያውቁት የእንግሊዝኛ ፊደል አማርኛ ይጻፉ፦ selam ሲሉ ወዲያው ሰላም ይሆናል። ሁሉም የግዕዝ ፊደላት፣ የግዕዝ ቁጥሮች (፩ ፪ ፫) እና ሥርዓተ ነጥቦች (። ፣) አሉት። የአማርኛ መዝገበ ቃላት ያለ ኢንተርኔት ሙሉ ቃላትን ይጠቁማል።
 
 ከቁልፎቹ በላይ ያሉት የAI ማስተካከያዎች ሰዋሰው ያስተካክላሉ፣ መልእክትዎን ሙያዊ ወይም ወዳጃዊ ያደርጋሉ፣ ያሳጥራሉ፤ በአማርኛም በእንግሊዝኛም።
 

@@ -3,8 +3,8 @@
   "path": "/privacy",
   "lang": "en",
   "title": "Privacy Policy - Addiyon Keyboard",
-  "description": "Addiyon Keyboard privacy policy: typing and suggestions run on-device. Text is sent only when you tap an AI quick edit. Analytics can be turned off.",
-  "updated": "2026-10-14",
+  "description": "Addiyon Keyboard privacy policy: typing and suggestions run on-device. Text is sent only when you tap an AI quick edit. No ads on the keyboard.",
+  "updated": "2026-12-11",
   "bodyPage": "privacy",
   "breadcrumbs": [
     [
@@ -17,7 +17,7 @@
 <main>
 <section class="privacy-section">
   <h1>Privacy Policy</h1>
-  <p class="privacy-meta">Effective date: October 14, 2026 · Applies to Addiyon Keyboard (<code>com.addiyon.keyboard</code>) and this website</p>
+  <p class="privacy-meta">Effective date: December 11, 2026 · Applies to Addiyon Keyboard (<code>com.addiyon.keyboard</code>) and this website</p>
 
   <nav class="privacy-toc" aria-label="Contents">
     <div class="privacy-toc-heading">CONTENTS</div>
@@ -28,6 +28,7 @@
       <li><a href="#p-account">Your account</a></li>
       <li><a href="#p-pro">Addiyon Pro purchases</a></li>
       <li><a href="#p-analytics">Anonymous usage analytics</a></li>
+      <li><a href="#p-ads">Ads in the app</a></li>
       <li><a href="#p-website">This website</a></li>
       <li><a href="#p-not-collected">What we never collect</a></li>
       <li><a href="#p-no-selling">No selling of data</a></li>
@@ -83,8 +84,13 @@
 
     <h2 id="p-analytics">Anonymous usage analytics</h2>
     <p>Product analytics is on by default and can be turned off at any time under <strong>Preferences → Share anonymous usage analytics</strong>. When on, Addiyon uses Google Analytics for Firebase to measure aggregate app opens, keyboard sessions, app version, general device information, and approximate city. Firebase assigns a pseudonymous identifier to an installation. Google derives approximate location from a network address and does not log the network address in Analytics.</p>
-    <p>Analytics events never contain typed text, suggestions, AI edits, voice transcripts, target-app identity, field information, contacts, account identifiers, or advertising identifiers. Google Signals, advertising-identifier collection, and advertising personalization are disabled. Turning analytics off stops future collection and resets the Firebase Analytics installation data.</p>
+    <p>Analytics events never contain typed text, suggestions, AI edits, voice transcripts, target-app identity, field information, contacts, account identifiers, or advertising identifiers. For analytics, Google Signals, advertising-identifier collection, and advertising personalization are disabled. Turning analytics off stops future collection and resets the Firebase Analytics installation data.</p>
     <p>Google Analytics event-level and pseudonymous user data is configured for two months without extending that period when a user returns. Aggregated reports may remain after event-level data is deleted. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Learn more about how Google uses information from apps that use its services</a>.</p>
+
+    <h2 id="p-ads">Ads in the app</h2>
+    <p>The keyboard itself never shows ads, and nothing you type is ever used for ads. If you do not have Addiyon Pro, the Addiyon app (its settings screens, not the keyboard) may show a full-screen ad from Google AdMob after you change your theme. People with Addiyon Pro see no ads.</p>
+    <p>To show and measure these ads, Google receives your device's advertising ID, network address (from which it derives approximate location), basic device information, and how you interact with the ad. Google may use this to show ads based on your interests. The ads software starts only when you open the app's own screens without Pro; it does not run while you type, and it has no access to your text, suggestions, clipboard or the app you are typing in.</p>
+    <p>You can reset or delete your advertising ID in Android under <strong>Settings → Google → Ads</strong>, and control personalized ads at <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>. Where the law requires it, such as in Europe and the UK, the app asks for your choice before any ad is requested. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from apps that use its services</a>.</p>
 
     <h2 id="p-website">This website</h2>
     <p>addiyonkeyboard.com uses Google Analytics to count visits and see which pages and tools are useful. It is on by default. It measures page views, scrolling, clicks on links such as Get it on Google Play, the browser and device type, and approximate city. Google derives approximate location from a network address and does not log the network address in Analytics.</p>
@@ -100,12 +106,11 @@
       <li>anything from password fields;</li>
       <li>your contacts, precise location, photos, files, or email content;</li>
       <li>your clipboard, suggestions, personal dictionary, voice recordings or voice transcripts;</li>
-      <li>the identity of the app you are typing in, field labels, or typing cadence;</li>
-      <li>advertising identifiers or advertising profiles.</li>
+      <li>the identity of the app you are typing in, field labels, or typing cadence.</li>
     </ul>
 
     <h2 id="p-no-selling">No selling of data</h2>
-    <p>We do not sell your data, and we do not use it for advertising or ad targeting. There are no third-party ad SDKs that track you across apps. We share data only with the service providers described in this policy (AI model providers, Google for analytics, app integrity and Play billing, our hosting providers and our email provider), only to run the app, or when the law requires it.</p>
+    <p>We do not sell your data. What you type, your account and your AI edits are never used for advertising. The only advertising data is what Google AdMob collects to show the in-app ads described above. We share data only with the service providers described in this policy (AI model providers, Google for analytics, ads, app integrity and Play billing, our hosting providers and our email provider), only to run the app, or when the law requires it.</p>
 
     <h2 id="p-permissions">Permissions</h2>
     <p>As a keyboard (input method), the app runs within Android's secure IME framework. In plain language:</p>
@@ -114,7 +119,8 @@
       <li><strong>Google Play billing</strong> (<code>BILLING</code>): lets you buy Addiyon Pro through Google Play.</li>
       <li><strong>Microphone</strong> (<code>RECORD_AUDIO</code>): used only for the optional voice typing feature, and only while you are actively dictating. Android asks for your explicit consent before this is ever granted, and the keyboard works fully without it. See the next section.</li>
       <li><strong>Vibrate</strong> (<code>VIBRATE</code>): used for haptic feedback on keypress, which you can turn off in the app's settings.</li>
-      <li><strong>Permissions added by Google libraries</strong> (such as <code>WAKE_LOCK</code>, install referrer and Android ad-services attribution entries from Firebase, and biometric entries from Google sign-in): these come with Google's standard libraries. Addiyon does not use advertising, and advertising-identifier collection is disabled.</li>
+      <li><strong>Advertising ID</strong> (<code>AD_ID</code> and Android ad-services entries): used only by Google AdMob for the in-app ads described above, for people without Addiyon Pro. Analytics does not read it.</li>
+      <li><strong>Permissions added by Google libraries</strong> (such as <code>WAKE_LOCK</code>, install referrer, and biometric entries from Google sign-in): these come with Google's standard libraries.</li>
     </ul>
 
     <h2 id="p-voice">Voice typing</h2>
